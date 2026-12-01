@@ -2,6 +2,14 @@
   "phase": 1,
   "updates": [
     {
+      "id": "1796149509039",
+      "type": "text",
+      "title": "Old Masjid Building Sold",
+      "desc": "The committee has signed an agreement to sell the old masjid building for ৳60,000. The buyer has paid an advance of ৳30,000, and the remaining ৳30,000 is due by 10 December 2026. Demolition can begin now and must be finished within 20 days of the agreement. The masjid keeps its doors, gate, microphone, wiring and fans.",
+      "phase": "ভাঙন কাজ",
+      "date": "2026-12-01"
+    },
+    {
       "id": "1796049420397",
       "type": "video",
       "ytid": "14UnAJo42WA",
