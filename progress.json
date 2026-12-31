@@ -2,10 +2,28 @@
   "phase": 1,
   "updates": [
     {
+      "id": "1798727329781",
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition12.jpeg",
+      "title": "Mosque Demolition Underway",
+      "desc": "Demolition of the old masjid building is underway as part of the reconstruction.",
+      "phase": "ভাঙন কাজ",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "1798727292667",
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition11.jpeg",
+      "title": "Mosque Demolition Underway",
+      "desc": "Demolition of the old masjid building is underway as part of the reconstruction.",
+      "phase": "ভাঙন কাজ",
+      "date": "2026-12-31"
+    },
+    {
       "id": "1798727008657",
       "type": "video",
       "ytid": "Q-reOttiQE4",
-      "title": "Mosque Demolition -Progress   9",
+      "title": "Mosque Demolition -Progress 9",
       "desc": "Demolition of the old masjid building is underway as part of the reconstruction.",
       "phase": "ভাঙন কাজ",
       "date": "2026-12-31"
