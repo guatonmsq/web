@@ -1,6 +1,15 @@
 {
-  "phase": 1,
+  "phase": 2,
   "updates": [
+    {
+      "id": "1798729232766",
+      "type": "video",
+      "ytid": "xfLV0Lmanrg",
+      "title": "Masjid Reconstruction Underway",
+      "desc": "Phase 1 of the reconstruction of  Masjid has begun. Demolition of the old building is complete, and construction materials bricks, have been purchased for the foundation work.",
+      "phase": "ফাউন্ডেশন",
+      "date": "2026-12-31"
+    },
     {
       "id": "1798727843363",
       "type": "video",
@@ -21,15 +30,6 @@
     },
     {
       "id": "1798727673513",
-      "type": "photo",
-      "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition17.jpeg",
-      "title": "Mosque Demolish - Complete",
-      "desc": "Demolition of the old masjid building is complete and cleared and leveled.",
-      "phase": "ভাঙন কাজ",
-      "date": "2026-12-31"
-    },
-    {
-      "id": "1798727633392",
       "type": "photo",
       "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition17.jpeg",
       "title": "Mosque Demolish - Complete",
