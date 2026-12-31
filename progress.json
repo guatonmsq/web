@@ -2,6 +2,15 @@
   "phase": 1,
   "updates": [
     {
+      "id": "1798727843363",
+      "type": "video",
+      "ytid": "lhag9gJjez8",
+      "title": "Mosque Demolish - Complete",
+      "desc": "Demolition of the old masjid building is complete and cleared and leveled.",
+      "phase": "ভাঙন কাজ",
+      "date": "2026-12-31"
+    },
+    {
       "id": "1798727700318",
       "type": "photo",
       "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition18.jpeg",
@@ -12,6 +21,15 @@
     },
     {
       "id": "1798727673513",
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition17.jpeg",
+      "title": "Mosque Demolish - Complete",
+      "desc": "Demolition of the old masjid building is complete and cleared and leveled.",
+      "phase": "ভাঙন কাজ",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "1798727633392",
       "type": "photo",
       "url": "https://raw.githubusercontent.com/guatonmsq/web/main/images/construction-progress/IMG-MosqueDemolition17.jpeg",
       "title": "Mosque Demolish - Complete",
